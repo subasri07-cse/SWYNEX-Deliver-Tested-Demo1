@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Access-related document retrieved,Access-related document retrieved,PASS,T01 output screenshot
+T02,Missing or empty input,Empty result,Empty result,PASS,T02 output screenshot
+T03,Constraint violation,Validation error for missing column,Validation error displayed,PASS,T03 output screenshot
